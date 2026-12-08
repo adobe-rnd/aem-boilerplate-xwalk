@@ -152,6 +152,12 @@
         "multi": false
       },
       {
+        "component": "hidden",
+        "valueType": "string",
+        "name": "imageMimeType",
+        "value": ""
+      },
+      {
         "component": "richtext",
         "name": "text",
         "value": "",
@@ -204,6 +210,12 @@
         "valueType": "string",
         "name": "imageAlt",
         "label": "Alt",
+        "value": ""
+      },
+      {
+        "component": "hidden",
+        "valueType": "string",
+        "name": "imageMimeType",
         "value": ""
       },
       {

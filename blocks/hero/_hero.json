@@ -35,6 +35,12 @@
           "value": ""
         },
         {
+          "component": "hidden",
+          "valueType": "string",
+          "name": "imageMimeType",
+          "value": ""
+        },
+        {
           "component": "richtext",
           "name": "text",
           "value": "",
